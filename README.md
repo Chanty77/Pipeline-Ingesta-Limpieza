@@ -110,6 +110,15 @@ Se verificó la correcta generación y lectura del archivo Parquet, así como la
 - El formato Parquet permite almacenar información de manera columnar y facilita su procesamiento en tareas de análisis de datos.
 - El archivo de salida no se incluye en Git porque se genera nuevamente al ejecutar el pipeline.
 
+## Pruebas automáticas
+
+El proyecto incorpora pruebas unitarias desarrolladas con `unittest`.
+
+Para ejecutar las pruebas:
+
+```powershell
+py -m unittest discover -s tests -v
+
 ## Autor
 
 **Chanty77**
